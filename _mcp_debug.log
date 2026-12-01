@@ -1,0 +1,7 @@
+[2026-11-02T04:09:07.345Z] [INFO] MCP server connection established
+[2026-11-02T04:09:07.346Z] [INFO] WARNING: Running without a command whitelist is strongly discouraged. Please configure a whitelist to restrict the commands that can be executed.
+[2026-11-02T04:09:07.346Z] [INFO] WARNING: Running without allowedRemotePaths is strongly discouraged. SFTP upload/download can read or write any path on the remote server. Configure allowedRemotePaths to restrict the SFTP surface.
+[2026-11-02T04:09:07.346Z] [INFO] Pre-connecting to all configured SSH servers...
+[2026-11-02T04:09:07.387Z] [INFO] Using DR02 legacy algorithms fallback for [default] 10.100.1.37
+[2026-11-02T04:09:07.394Z] [INFO] Using password authentication for [default]
+[2026-11-02T04:09:07.403Z] [INFO] Received stdin end, shutting down SSH MCP server...
